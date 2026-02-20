@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー - MyKomon Schedule Auto-Fill</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Hiragino Kaku Gothic ProN", "Meiryo", "Segoe UI", sans-serif; background: #f8f9fa; color: #333; line-height: 1.8; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 24px; margin-bottom: 8px; color: #2c6fbb; }
+  .subtitle { font-size: 14px; color: #888; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #e8e8e8; color: #2c6fbb; }
+  p, ul { margin-bottom: 16px; font-size: 15px; }
+  ul { padding-left: 24px; }
+  li { margin-bottom: 6px; }
+  .updated { margin-top: 40px; font-size: 13px; color: #999; text-align: right; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>プライバシーポリシー</h1>
+  <p class="subtitle">MyKomon 工数入力アシスト Chrome 拡張機能</p>
+
+  <h2>1. はじめに</h2>
+  <p>本プライバシーポリシーは、Chrome 拡張機能「MyKomon 工数入力アシスト」（以下「本拡張機能」）における個人情報およびユーザーデータの取り扱いについて説明します。</p>
+
+  <h2>2. 収集するデータ</h2>
+  <p>本拡張機能は、以下のデータをお使いのブラウザ内（ローカル）にのみ保存します。</p>
+  <ul>
+    <li><strong>自動入力ルール</strong>：ユーザーが設定したパターンマッチングルール（タイトルパターン、顧客名、業務分類名）</li>
+  </ul>
+  <p>これらのデータは <code>chrome.storage.local</code> API を使用してブラウザ内にのみ保存され、外部サーバーには一切送信されません。</p>
+
+  <h2>3. データの使用目的</h2>
+  <p>保存されたルールデータは、以下の目的でのみ使用されます。</p>
+  <ul>
+    <li>MyKomon（www.mykomon.com）のスケジュール画面において、顧客名・業務分類を自動入力するためのパターンマッチング</li>
+  </ul>
+
+  <h2>4. 外部へのデータ送信</h2>
+  <p>本拡張機能は、外部のサーバーやサービスにデータを送信しません。通信は MyKomon（www.mykomon.com）との間でのみ発生し、これはスケジュールの読み取りと保存のために必要な通信です。</p>
+  <ul>
+    <li>アナリティクスやトラッキングツールは使用していません</li>
+    <li>広告ネットワークとの連携はありません</li>
+    <li>第三者へのデータ提供・販売は一切行いません</li>
+  </ul>
+
+  <h2>5. ウェブサイトへのアクセス</h2>
+  <p>本拡張機能は <code>www.mykomon.com</code> の特定のページ（スケジュール管理画面）でのみ動作します。これは、スケジュールの読み取り・編集・保存を行うために必要なアクセスです。それ以外のウェブサイトにはアクセスしません。</p>
+
+  <h2>6. データの保管と削除</h2>
+  <ul>
+    <li>すべてのデータはブラウザのローカルストレージにのみ保存されます</li>
+    <li>拡張機能をアンインストールすると、保存されたすべてのデータは自動的に削除されます</li>
+    <li>オプション画面からルールを個別に削除することも可能です</li>
+  </ul>
+
+  <h2>7. セキュリティ</h2>
+  <p>本拡張機能はデータの安全性を確保するため、以下の対策を講じています。</p>
+  <ul>
+    <li>すべてのデータはブラウザ内にのみ保存し、外部送信を行いません</li>
+    <li>必要最小限の権限のみを使用しています</li>
+    <li>MyKomon との通信には既存のセッション認証と CSRF トークンを使用しています</li>
+  </ul>
+
+  <h2>8. お問い合わせ</h2>
+  <p>本プライバシーポリシーに関するお問い合わせは、Chrome Web Store の拡張機能ページよりご連絡ください。</p>
+
+  <h2>9. ポリシーの変更</h2>
+  <p>本プライバシーポリシーは予告なく変更される場合があります。変更があった場合は、本ページにて更新いたします。</p>
+
+  <p class="updated">最終更新日: 2026年2月20日</p>
+</div>
+</body>
+</html>
